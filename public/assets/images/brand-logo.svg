@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 90">
+  <rect x="20" y="10" width="70" height="70" rx="16" fill="#eef4fb"/>
+  <path d="M55 25 74 35v21L55 67 36 56V35z" fill="none" stroke="#345b8c" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="55" cy="46" r="7" fill="#45a6c8"/>
+  <path d="M55 25v14m19-4L62 42m12 14-12-7M55 67V53m-19 3 12-7m-12-14 12 7" fill="none" stroke="#345b8c" stroke-width="3"/>
+  <text x="104" y="52" fill="#475569" font-family="Arial, sans-serif" font-size="13" font-weight="700">TECH</text>
+</svg>

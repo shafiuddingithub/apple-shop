@@ -50,9 +50,10 @@
 <div>
     @yield('content')
 </div>
-<script src="{{asset('assets/js/scripts.js')}}"></script>
-<script src="{{asset('assets/js/magnific-popup.min.js')}}"></script>
 <script src="{{asset('assets/js/popper.min.js')}}"></script>
 <script src="{{asset('assets/bootstrap/js/bootstrap.min.js')}}"></script>
+<script src="{{asset('assets/js/magnific-popup.min.js')}}"></script>
+<script src="{{asset('assets/js/parallax.js')}}"></script>
+<script src="{{asset('assets/js/scripts.js')}}"></script>
 </body>
 </html>
